@@ -1,4 +1,4 @@
-Welcome to the cs_java-example1 wiki!
+Добро пожаловать на вики-страницу _**cs_java-example1**_
 
 * [Как объединить выполнение кода csharp и кода java в одном процессе?](interaction-between-csharp-and-java)
 * [Как создан этот проект](Как-создан-этот-проект)
